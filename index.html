@@ -7,46 +7,48 @@
     <title>AI AfrikaansPoem Generator</title>
   </head>
   <body>
-    <header>
-      <h1>AI Afrikaans Poem Generator</h1>
-    </header>
+    <div class="container">
+      <header>
+        <h1>AI Afrikaans Poem Generator</h1>
+      </header>
 
-    <main>
-      <form>
-        <input
-          type="text"
-          placeholder="Enter the topic of the Afrikaans poem"
-          autofocus
-          required
-          autocomplete="off"
-        />
-        <input type="submit" />
-      </form>
-      <div>
-        Die son sak stadig oor die see,
-        <br />
-        Die wind fluister sag deur die boom
-      </div>
-    </main>
+      <main>
+        <form>
+          <input
+            type="text"
+            placeholder="Enter the topic of the Afrikaans poem"
+            autofocus
+            required
+            autocomplete="off"
+            class="instructions"
+          />
+          <input type="submit" class="submit-button" />
+        </form>
+        <div class="poem">
+          Die son sak stadig oor die see,
+          <br />
+          Die wind fluister sag deur die boom
+        </div>
+      </main>
 
-    <footer>
-      This AI project was coded by
-      <a href="https://github.com/No5i" target="_blank">Nosipho Mdingi</a> and
-      is open-sourced on
-      <a
-        href="https://github.com/No5i/Afrikaans-poem-generator"
-        target="_blank"
-      >
-        GitHub</a
-      >
-      and is hosted on<a
-        href="https://afrikaans-poem-generator.netlify.app"
-        target="_blank"
-      >
-        Netlify</a
-      >
-    </footer>
-
+      <footer>
+        This AI project was coded by
+        <a href="https://github.com/No5i" target="_blank">Nosipho Mdingi</a> and
+        is open-sourced on
+        <a
+          href="https://github.com/No5i/Afrikaans-poem-generator"
+          target="_blank"
+        >
+          GitHub</a
+        >
+        and is hosted on<a
+          href="https://afrikaans-poem-generator.netlify.app"
+          target="_blank"
+        >
+          Netlify</a
+        >
+      </footer>
+    </div>
     <script src="src/index.js"></script>
   </body>
 </html>
